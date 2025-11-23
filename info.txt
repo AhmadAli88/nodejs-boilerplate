@@ -1,0 +1,4 @@
+1- .platform is use for nginx configuration which we have use to increase file limit coming from frontend.
+reference: 
+
+https://stackoverflow.com/questions/18908426/increasing-client-max-body-size-in-nginx-conf-on-aws-elastic-beanstalk
